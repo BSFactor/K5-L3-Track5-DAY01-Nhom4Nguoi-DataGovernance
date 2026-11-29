@@ -4,6 +4,8 @@ Mỗi nhóm nhận một ca trong [ho-so-ca/](../ho-so-ca/), điền Phần A, v
 
 Nhịp: 0–5′ giao ca · 5–20′ Phần A · 20–35′ Phần B · 35–47′ trình bày (nhóm cùng ca chỉ nêu điểm khác) · 47–50′ bình chọn.
 
+Bài được chấm theo [thang 100 điểm](07-phieu-ra-lop-va-thang-cham.md#thang-chấm-lab-theo-nhóm--100-điểm); đọc trước khi làm.
+
 ## Phần A · Phiếu mổ xẻ
 
 | # | Câu hỏi | Bài video | Trả lời |

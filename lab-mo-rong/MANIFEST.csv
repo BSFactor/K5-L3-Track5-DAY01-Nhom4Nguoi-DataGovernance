@@ -6,7 +6,7 @@ data/ref_cities.csv,5,163
 data/ref_partners.csv,5,305
 data/ref_services.csv,3,138
 data/revenue_txn.csv,40440,6345647
-day1_lab.ipynb,,6633
+day1_lab.ipynb,,6626
 incident/emails.csv,11,3072
 incident/etl_job_log.csv,281,45463
 incident/event_cards.csv,12,1077

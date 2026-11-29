@@ -35,7 +35,7 @@ Dùng bảng doanh thu theo kênh và bảng dữ liệu chuyến đi trong [H�
 | Custodian | | |
 | Consumer | | |
 | Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản; xem [trích luật](08-trich-luat-du-lieu-60-2024.md)) | | |
-| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân | | |
+| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân (xem [trích luật](09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md)) | | |
 | Dữ liệu này của ai? | | |
 | Ai được dùng, vào mục đích gì? | | |
 | Thế nào là đúng? | | |

@@ -17,7 +17,7 @@ Mục tiêu ngày: phân biệt governance với management, gán đúng owner /
 | 2:10–2:45 | Capstone · Làm quen CaseCo | [handouts/06](handouts/06-capstone-lam-quen-caseco.md) |
 | 2:45–3:00 | Chốt bài, phiếu ra lớp | [handouts/07](handouts/07-phieu-ra-lop-va-thang-cham.md) |
 
-Slide: [slides/slides-ngay-1.html](slides/slides-ngay-1.html) · Bản lab dạng web: [lab/lab-ngay-1.html](lab/lab-ngay-1.html) (mở bằng trình duyệt).
+Trích luật: [Luật Dữ liệu 60/2024, Điều 3 và 15](handouts/08-trich-luat-du-lieu-60-2024.md) · Slide: [slides/slides-ngay-1.html](slides/slides-ngay-1.html) · Bản lab dạng web: [lab/lab-ngay-1.html](lab/lab-ngay-1.html) (mở bằng trình duyệt).
 
 ## Lab mở rộng · Vụ doanh thu kênh Ví "giảm 18%"
 

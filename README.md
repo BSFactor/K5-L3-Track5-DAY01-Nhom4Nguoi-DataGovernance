@@ -82,7 +82,7 @@ flowchart LR
 | 2:10–2:45 | Capstone · Làm quen CaseCo | [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) |
 | 2:45–3:00 | Chốt bài, phiếu ra lớp | [handout 07](docs/handouts/07-phieu-ra-lop-va-thang-cham.md) |
 
-Trích luật: [Luật Dữ liệu 60/2024](docs/handouts/08-trich-luat-du-lieu-60-2024.md), [Luật BVDLCN 91/2025](docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md) · Slide: [`docs/slides/slides-ngay-1.html`](docs/slides/slides-ngay-1.html) · Lab dạng web: [`docs/lab/lab-ngay-1.html`](docs/lab/lab-ngay-1.html) (mở bằng trình duyệt).
+Trích luật: [Luật Dữ liệu 60/2024](docs/handouts/08-trich-luat-du-lieu-60-2024.md), [Luật BVDLCN 91/2025](docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md) · Lab dạng web: [`docs/lab/lab-ngay-1.html`](docs/lab/lab-ngay-1.html) (mở bằng trình duyệt).
 
 ### Lab mở rộng · Vụ doanh thu kênh Ví "giảm 18%"
 
@@ -129,7 +129,7 @@ check_setup.py     kiểm tra môi trường              data/   dữ liệu gi
 AGENTS.md          dành cho agent đang giúp bạn     REPORT_TEMPLATE.md  mẫu báo cáo
 Rubric.md          cách chấm điểm
 docs/handouts/     9 handout của buổi               docs/ho-so-ca/  3 ca thật có nguồn
-docs/slides/       slide buổi học                   docs/lab/       bản lab dạng web
+docs/lab/          bản lab dạng web
 ```
 
 ## Dữ liệu

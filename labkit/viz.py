@@ -6,7 +6,7 @@ Hình chỉ cho thấy triệu chứng; nguyên nhân là phần nhóm tự truy
 """
 from __future__ import annotations
 
-ACCENT, MUTED, WARN, OK = "#c83538", "#b8c0cc", "#e0a030", "#9bbf9b"
+ACCENT, MUTED, OK = "#c83538", "#b8c0cc", "#9bbf9b"
 
 
 def _clean(ax):
@@ -57,9 +57,9 @@ def revenue_weekly(con, channel: str = "VI", focus: str = "2026-02-23", ax=None)
 
 
 def etl_status(con, ax=None):
-    """Mỗi ngày job nạp dữ liệu chạy ra sao: bình thường, chỉ cảnh báo, hay báo lỗi.
+    """Màn hình giám sát job nạp dữ liệu: mỗi ngày có báo lỗi hay không.
 
-    Một ô là một ngày. Ngày có ít nhất một lần chạy cảnh báo tô màu cam, có lỗi tô màu đỏ.
+    Một ô là một ngày. Ngày có ít nhất một lần chạy lỗi tô màu đỏ, còn lại màu xanh.
 
     Args:
         con: kết nối từ ``labkit.connect()``.
@@ -73,11 +73,11 @@ def etl_status(con, ax=None):
 
     df = con.sql(
         """SELECT run_date,
-                  max(CASE status WHEN 'FAILED' THEN 2 WHEN 'WARN' THEN 1 ELSE 0 END) AS level
+                  max(CASE status WHEN 'FAILED' THEN 1 ELSE 0 END) AS level
            FROM etl_job_log GROUP BY 1 ORDER BY 1"""
     ).df()
     runs = con.sql("SELECT status, count(*) AS n FROM etl_job_log GROUP BY 1").df().set_index("status").n
-    palette = [OK, WARN, ACCENT]
+    palette = [OK, ACCENT]
     if ax is None:
         _, ax = plt.subplots(figsize=(8, 4.2))
     ncol = 14
@@ -90,10 +90,9 @@ def etl_status(con, ax=None):
     ax.set_ylim(-(len(df) - 1) // ncol - 0.4, 1.4)
     ax.set_aspect("equal")
     ax.axis("off")
-    n_warn, n_fail = int(runs.get("WARN", 0)), int(runs.get("FAILED", 0))
-    ax.set_title(f"Job nạp dữ liệu: {n_fail} lần báo lỗi, nhưng {n_warn} lần chỉ «cảnh báo»\n"
+    n_fail = int(runs.get("FAILED", 0))
+    ax.set_title(f"Job nạp dữ liệu: {n_fail} lần báo lỗi trong {len(df)} ngày chạy\n"
                  "mỗi ô là một ngày chạy", loc="left", fontsize=12)
-    ax.legend(handles=[Patch(color=OK, label="bình thường"), Patch(color=WARN, label="có cảnh báo"),
-                       Patch(color=ACCENT, label="có lỗi")],
-              loc="upper center", bbox_to_anchor=(0.5, 0.02), ncol=3, frameon=False, fontsize=9)
+    ax.legend(handles=[Patch(color=OK, label="không lỗi"), Patch(color=ACCENT, label="có lỗi")],
+              loc="upper center", bbox_to_anchor=(0.5, 0.02), ncol=2, frameon=False, fontsize=9)
     return ax

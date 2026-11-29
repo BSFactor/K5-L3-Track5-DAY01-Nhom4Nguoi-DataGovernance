@@ -38,7 +38,7 @@ Lab mở rộng dùng dữ liệu giả lập của CaseCo. Mỗi hình dưới 
 </tr>
 <tr>
 <td><sub><b>Con số ai cũng thấy.</b> <code>L.viz.revenue_weekly(con)</code>: dashboard báo doanh thu kênh Ví giảm 18%. Khách bỏ đi thật, hay con số sai?</sub></td>
-<td><sub><b>Tín hiệu ít ai đọc.</b> <code>L.viz.etl_status(con)</code>: hệ thống nạp dữ liệu không báo lỗi lần nào. Vậy các cảnh báo là gì, ai lẽ ra phải xem?</sub></td>
+<td><sub><b>Tín hiệu ít ai đọc.</b> <code>L.viz.etl_status(con)</code>: màn hình giám sát xanh suốt, không báo lỗi lần nào. Xanh có nghĩa là dữ liệu đúng không?</sub></td>
 </tr>
 </table>
 

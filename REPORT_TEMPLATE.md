@@ -6,6 +6,28 @@ Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "
 - **Thành viên:** …
 - **Ca được giao:** …
 
+> [!TIP]
+> **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
+
+## Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu)
+
+Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
+
+- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
+- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
+- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+
+## Dòng thời gian
+
+Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. Khoảng cách giữa "bắt đầu" và "phát hiện" là thời gian phát hiện; ghi rõ nó.
+
+| Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn (tệp, dòng) |
+|---|---|---|---|
+| … | Lỗi bắt đầu | … | … |
+| … | … | … | … |
+| … | Được phát hiện | … | … |
+| … | Được xử lý | … | … |
+
 ## Phần A · Phiếu mổ xẻ
 
 | # | Câu hỏi | Trả lời | Bằng chứng (tệp, ngày, dòng) |
@@ -56,6 +78,12 @@ Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "
 | Bằng chứng để lại | … |
 | Đáng làm không | … |
 
-## Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố"
+## Đề xuất của nhóm
+
+Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
 …
+
+| Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
+|---|---|---|---|
+| … | … | … | … |

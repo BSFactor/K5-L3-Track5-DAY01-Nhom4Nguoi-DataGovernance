@@ -10,7 +10,7 @@
 | 1 | Quyết định cụ thể, nhưng người giữ là một phòng ban, hoặc thiếu lý do |
 | 0 | Quyết định mơ hồ ("quản lý dữ liệu"), hoặc người giữ là "IT" |
 
-## Thang chấm lab (theo nhóm · 6 tiêu chí × 2 điểm)
+## Thang chấm lab (theo nhóm · 7 tiêu chí × 2 điểm = 14 điểm)
 
 
 | Tiêu chí | 2 điểm | 1 điểm | 0 điểm |
@@ -21,3 +21,4 @@
 | Kiểu hỏng | Có kiểu và một dấu hiệu đo được, hoặc lập luận vì sao không khớp | Có kiểu, không có dấu hiệu | Không có |
 | Chi phí | Xếp đúng 3 loại; ước đoán có khoảng và giả định | Xếp đúng nhưng ước đoán không ghi giả định | Xếp sai hoặc bỏ trống |
 | Thẻ kiểm soát | Cả 3 thẻ đạt đủ 4 tiêu chí (ngưỡng, người ký, tự động, bằng chứng) | Một đến hai thẻ đạt | Không thẻ nào đạt |
+| Đáng làm không | So chi phí với rủi ro, có giả định | Có so nhưng không giả định | Không so |

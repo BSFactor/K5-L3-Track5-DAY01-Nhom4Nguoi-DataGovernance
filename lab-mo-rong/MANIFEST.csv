@@ -1,0 +1,15 @@
+path,rows,bytes
+assets/data_assets.csv,10,1879
+data/fct_revenue_daily.csv,521,25319
+data/gl_revenue_monthly.csv,6,405
+data/ref_cities.csv,5,163
+data/ref_partners.csv,5,305
+data/ref_services.csv,3,138
+data/revenue_txn.csv,40440,6345647
+day1_lab.ipynb,,6633
+incident/emails.csv,11,3072
+incident/etl_job_log.csv,281,45463
+incident/event_cards.csv,12,1077
+incident/incident_effort.csv,10,1097
+incident/tickets.csv,5,1857
+params/cost_parameters.csv,9,1522

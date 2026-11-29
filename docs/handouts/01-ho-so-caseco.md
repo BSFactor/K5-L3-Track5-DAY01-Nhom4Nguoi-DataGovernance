@@ -25,4 +25,4 @@ CaseCo vận hành một ứng dụng đặt xe. Khách đặt chuyến trên �
 
 Dashboard báo doanh thu một kênh giảm 18%, và ban điều hành cắt ngân sách marketing. Ba nhóm được hỏi đều trả lời: "không phải việc của tôi".
 
-Hồ sơ này cố ý **không** ghi ai là owner của bảng doanh thu và bảng chuyến đi: bạn tự xác định trong capstone. Dữ liệu chi tiết của vụ 18% nằm ở [lab mở rộng](../lab-mo-rong/).
+Hồ sơ này cố ý **không** ghi ai là owner của bảng doanh thu và bảng chuyến đi: bạn tự xác định trong capstone. Dữ liệu chi tiết của vụ 18% nằm ở [lab mở rộng](../../starter.ipynb) (dữ liệu ở [`data/`](../../data/)).

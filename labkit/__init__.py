@@ -2,7 +2,7 @@
 
     import labkit as L
     con = L.connect()                      # mọi bảng CSV thành view DuckDB
-    L.viz.revenue_by_partner(con)          # triệu chứng: doanh thu kênh Ví theo đối tác
+    L.viz.revenue_weekly(con)              # triệu chứng: doanh thu kênh Ví theo tuần
     L.check_submission("capstone/ten-nhom")
 
 Mọi hàm có docstring Google-style: ``help(L.connect)``.

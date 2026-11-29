@@ -18,6 +18,13 @@
 
 Trong 3 giờ bạn sẽ phân biệt **governance** với **management**, gán đúng **owner / steward / custodian / consumer**, đọc một sự cố thật theo chuỗi *lỗi tồn tại → có người thấy → quyết định chính thức*, và viết **thẻ kiểm soát** kiểm tra được.
 
+**Dành cho ai:** học viên không cần nền kỹ thuật. Phần chính làm trên giấy; notebook là phần mở rộng cho ai muốn tự tra dữ liệu.
+
+**Sau buổi học bạn làm được:**
+- chỉ ra *quyết định nào* bị thiếu đằng sau một sự cố dữ liệu, thay vì chỉ nêu lỗi kỹ thuật;
+- giao quyết định đó cho *một chức danh* cụ thể (owner, steward, custodian hay consumer);
+- viết thẻ kiểm soát có ngưỡng, người ký, cách tự động và bằng chứng, rồi tính xem có đáng làm không.
+
 Mục tiêu không phải tìm ra lỗi kỹ thuật, mà là **gọi đúng quyết định bị thiếu, giao cho đúng người, và đặt kiểm soát** có ngưỡng, người ký, cách tự động và bằng chứng.
 
 ## Bạn sẽ nhìn thấy gì
@@ -30,8 +37,8 @@ Lab mở rộng dùng dữ liệu giả lập của CaseCo. Mỗi hình dưới 
 <td width="50%"><img src="docs/assets/etl-log.png" alt="Nhật ký chạy job ETL theo trạng thái"></td>
 </tr>
 <tr>
-<td><sub><b>Triệu chứng.</b> <code>L.viz.revenue_by_partner(con)</code>: dashboard báo kênh Ví giảm. Đối tác nào, từ ngày nào?</sub></td>
-<td><sub><b>Nhật ký ETL.</b> <code>L.viz.etl_runs(con)</code>: job có "lỗi" không, hay chỉ cảnh báo mà không ai đọc?</sub></td>
+<td><sub><b>Con số ai cũng thấy.</b> <code>L.viz.revenue_weekly(con)</code>: dashboard báo doanh thu kênh Ví giảm 18%. Khách bỏ đi thật, hay con số sai?</sub></td>
+<td><sub><b>Tín hiệu ít ai đọc.</b> <code>L.viz.etl_status(con)</code>: hệ thống nạp dữ liệu không báo lỗi lần nào. Vậy các cảnh báo là gì, ai lẽ ra phải xem?</sub></td>
 </tr>
 </table>
 

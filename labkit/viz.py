@@ -1,13 +1,29 @@
-"""Hình vẽ một dòng lệnh cho các triệu chứng của vụ "kênh Ví giảm 18%"."""
+"""Hình một dòng lệnh, viết cho người đọc không chuyên kỹ thuật.
+
+Mỗi hình theo cùng một quy tắc: tiêu đề là một câu nói điều cần thấy, chỉ một màu
+nhấn cho điểm quan trọng, phần còn lại màu xám, ghi chú đặt ngay trên hình.
+Hình chỉ cho thấy triệu chứng; nguyên nhân là phần nhóm tự truy.
+"""
 from __future__ import annotations
 
+ACCENT, MUTED, WARN, OK = "#c83538", "#b8c0cc", "#e0a030", "#9bbf9b"
 
-def revenue_by_partner(con, channel: str = "VI", ax=None):
-    """Doanh thu theo ngày của một kênh trên dashboard, tách theo đối tác.
+
+def _clean(ax):
+    for s in ("top", "right", "left"):
+        ax.spines[s].set_visible(False)
+    ax.tick_params(left=False)
+
+
+def revenue_weekly(con, channel: str = "VI", focus: str = "2026-02-23", ax=None):
+    """Doanh thu theo tuần của một kênh như dashboard đang báo, tô đậm tuần cần xem.
+
+    Chỉ vẽ các tuần đủ 7 ngày dữ liệu. Ghi chú mức thay đổi của tuần ``focus`` so với tuần trước.
 
     Args:
         con: kết nối từ ``labkit.connect()``.
-        channel: mã kênh trong ``fct_revenue_daily`` (``VI``, ``THE``, ``TIEN_MAT``).
+        channel: mã kênh trong ``fct_revenue_daily`` (``VI`` là kênh Ví).
+        focus: ngày thứ Hai của tuần cần tô đậm (YYYY-MM-DD).
         ax: trục matplotlib có sẵn; None thì tạo mới.
 
     Returns:
@@ -16,19 +32,34 @@ def revenue_by_partner(con, channel: str = "VI", ax=None):
     import matplotlib.pyplot as plt
 
     df = con.sql(
-        f"""SELECT booking_date, coalesce(partner_code, '(không)') AS partner, sum(revenue_vnd) / 1e6 AS rev
-            FROM fct_revenue_daily WHERE channel = '{channel}' GROUP BY ALL ORDER BY 1"""
-    ).df().pivot(index="booking_date", columns="partner", values="rev")
+        f"""SELECT date_trunc('week', booking_date) AS week, sum(revenue_vnd) / 1e6 AS rev
+            FROM fct_revenue_daily WHERE channel = '{channel}'
+            GROUP BY 1 HAVING count(DISTINCT booking_date) = 7 ORDER BY 1"""
+    ).df()
+    labels = [w.strftime("%d/%m") for w in df.week]
+    i = labels.index(f"{focus[8:10]}/{focus[5:7]}")
+    change = df.rev[i] / df.rev[i - 1] - 1
     if ax is None:
-        _, ax = plt.subplots(figsize=(10, 3.6))
-    df.plot(ax=ax, lw=1.4)
-    ax.set(title=f"Dashboard: doanh thu kênh {channel} theo đối tác", xlabel="ngày đặt", ylabel="triệu VND")
-    ax.grid(alpha=0.3)
+        _, ax = plt.subplots(figsize=(8, 4.2))
+    colors = [ACCENT if k == i else MUTED for k in range(len(df))]
+    ax.bar(labels, df.rev, color=colors, width=0.7)
+    for k, v in enumerate(df.rev):
+        ax.text(k, v + 3, f"{v:.0f}", ha="center", fontsize=9, color=ACCENT if k == i else "#555")
+    ax.annotate(f"{change:+.0%} so với tuần trước", (i, df.rev.max() * 1.13), ha="center",
+                fontsize=11, fontweight="bold", color=ACCENT)
+    ax.set_ylim(0, df.rev.max() * 1.25)
+    ax.set_yticks([])
+    ax.set_xlabel("tuần bắt đầu từ thứ Hai", color="#555")
+    ax.set_title(f"Dashboard: doanh thu kênh Ví tuần {labels[i]} giảm {abs(change):.0%}\n"
+                 "triệu VND mỗi tuần", loc="left", fontsize=12)
+    _clean(ax)
     return ax
 
 
-def etl_runs(con, ax=None):
-    """Số lần chạy job ETL mỗi ngày, tô màu theo trạng thái (SUCCESS, WARN…).
+def etl_status(con, ax=None):
+    """Mỗi ngày job nạp dữ liệu chạy ra sao: bình thường, chỉ cảnh báo, hay báo lỗi.
+
+    Một ô là một ngày. Ngày có ít nhất một lần chạy cảnh báo tô màu cam, có lỗi tô màu đỏ.
 
     Args:
         con: kết nối từ ``labkit.connect()``.
@@ -38,14 +69,31 @@ def etl_runs(con, ax=None):
         Trục matplotlib đã vẽ.
     """
     import matplotlib.pyplot as plt
+    from matplotlib.patches import Patch
 
-    df = con.sql("SELECT run_date, status, count(*) AS n FROM etl_job_log GROUP BY ALL ORDER BY 1").df()
-    df = df.pivot(index="run_date", columns="status", values="n").fillna(0)
+    df = con.sql(
+        """SELECT run_date,
+                  max(CASE status WHEN 'FAILED' THEN 2 WHEN 'WARN' THEN 1 ELSE 0 END) AS level
+           FROM etl_job_log GROUP BY 1 ORDER BY 1"""
+    ).df()
+    runs = con.sql("SELECT status, count(*) AS n FROM etl_job_log GROUP BY 1").df().set_index("status").n
+    palette = [OK, WARN, ACCENT]
     if ax is None:
-        _, ax = plt.subplots(figsize=(10, 3.2))
-    colors = {"SUCCESS": "#9bbf9b", "WARN": "#e0a030", "FAILED": "#c83538"}
-    df.plot.bar(ax=ax, stacked=True, width=0.9, color=[colors.get(c, "#667085") for c in df.columns])
-    step = max(len(df) // 12, 1)
-    ax.set_xticks(range(0, len(df), step), [str(d)[:10] for d in df.index[::step]], rotation=0, fontsize=8)
-    ax.set(title="Nhật ký ETL: số lần chạy mỗi ngày theo trạng thái", xlabel="ngày chạy", ylabel="số lần chạy")
+        _, ax = plt.subplots(figsize=(8, 4.2))
+    ncol = 14
+    for k, lv in enumerate(df.level):
+        ax.add_patch(plt.Rectangle((k % ncol, -(k // ncol)), 0.9, 0.9, color=palette[int(lv)]))
+    for r in range(0, len(df), ncol):
+        ax.text(-0.3, -(r // ncol) + 0.45, df.run_date[r].strftime("%d/%m"), ha="right", va="center",
+                fontsize=9, color="#555")
+    ax.set_xlim(-2.2, ncol)
+    ax.set_ylim(-(len(df) - 1) // ncol - 0.4, 1.4)
+    ax.set_aspect("equal")
+    ax.axis("off")
+    n_warn, n_fail = int(runs.get("WARN", 0)), int(runs.get("FAILED", 0))
+    ax.set_title(f"Job nạp dữ liệu: {n_fail} lần báo lỗi, nhưng {n_warn} lần chỉ «cảnh báo»\n"
+                 "mỗi ô là một ngày chạy", loc="left", fontsize=12)
+    ax.legend(handles=[Patch(color=OK, label="bình thường"), Patch(color=WARN, label="có cảnh báo"),
+                       Patch(color=ACCENT, label="có lỗi")],
+              loc="upper center", bbox_to_anchor=(0.5, 0.02), ncol=3, frameon=False, fontsize=9)
     return ax

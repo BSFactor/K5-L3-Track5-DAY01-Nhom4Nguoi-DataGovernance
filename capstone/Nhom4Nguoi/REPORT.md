@@ -1,7 +1,5 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
-Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
-
 - **Nhóm:** Nhom4Nguoi
 - **Thành viên:**
     - Nguyễn Nam Khánh - 2A202603871
@@ -13,38 +11,52 @@ Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "
 > [!TIP]
 > **Viết theo lối "không đổ lỗi"** (blameless): tìm quyết định và quy trình còn thiếu, không tìm người để trách. Ghi chức danh, không ghi tên người.
 
-## Tóm tắt cho lãnh đạo (viết sau cùng, tối đa 3 câu)
+## Tóm tắt cho lãnh đạo
 
-Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
+- **Kết luận:** sự cố xảy ra vì không có quyết định chính thức chặn việc dùng thu nhập năm chia bình quân làm căn cứ lập nợ khi chưa có xác nhận bằng văn bản rằng cách tính này hợp luật.
+- **Con số đáng chú ý nhất:** từ cảnh báo pháp lý (11/2014) đến khi dừng (11/2019) là khoảng 5 năm, và riêng tiền hoàn cùng hai khoản dàn xếp đã khoảng 1,33 tỷ AUD (746 + 112 + 475 triệu; nhóm tự cộng các khoản khác nhau về tính chất).
+- **Đề nghị:** nếu áp dụng cho một hệ thống tương tự hôm nay, Giám đốc Chính sách Trợ cấp cần phê duyệt Thẻ 1 (bộ ca kiểm thử kèm xác nhận pháp lý) trước ngày 31/01/2027, và không phát hành phiên bản quy tắc mới khi thẻ này chưa chạy.
 
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+## Cách đọc nguồn
+
+| Ký hiệu | Nguồn | Mức kiểm chứng |
+|---|---|---|
+| HS | `docs/ho-so-ca/robodebt.md`, kèm số dòng | Hồ sơ ca trong repo |
+| D1–D7 | Dữ kiện đánh số của ca Robodebt trong `docs/lab/lab-ngay-1.html` | Tài liệu lab trong repo |
+| TQ | [Overview of Final Report, đăng trên trang APRA](https://www.apra.gov.au/sites/default/files/2024-02/Robodebt%20Royal%20Commision%20-%20Overview%20of%20Final%20Report.pdf) | Bản tổng quan 2 trang, không phải báo cáo gốc; đã đọc toàn văn |
+| HRLC | [Tóm tắt phán quyết duyệt dàn xếp ngày 11/06/2021](https://www.hrlc.org.au/case-summaries/2021-9-30-the-federal-court-approves-a-112-million-settlement-for-the-failures-of-the-robodebt-system) | Nguồn thứ cấp; đã đọc trang |
+| RC | Royal Commission into the Robodebt Scheme, *Report* (07/07/2023), https://robodebt.royalcommission.gov.au | Báo cáo gốc, **chưa đối chiếu trực tiếp**. Các mốc ghi "RC" mới được kiểm qua tóm tắt tìm kiếm từ nguồn thứ cấp |
+| CT | [Canberra Times, về các quyết định của AAT](https://canberratimes.com.au/story/8265616/like-reading-your-own-obituary-leading-robodebt-critic-reacts-to-royal-commission-report) | Nguồn báo chí; mới xem qua tóm tắt tìm kiếm |
+| SA | [Services Australia: dàn xếp sau kháng cáo](https://www.servicesaustralia.gov.au/robodebt-class-action-appeal-settlement) | Trang không tải được; số liệu lấy từ tóm tắt tìm kiếm |
 
 ## Dòng thời gian
 
-Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **Thời gian phát hiện / kéo dài:** cảnh báo pháp lý nội bộ có từ tháng 11/2014 (trước khi triển khai), nhưng hệ thống vẫn chạy suốt **4 năm (2015–2019)** mới bị dừng chính thức; đến ngày 07/07/2023 (sau 8 năm) Ủy ban Hoàng gia mới công bố báo cáo tổng kết.
+**Thời gian phát hiện:** vấn đề pháp lý đã được nêu từ **11/2014**, trước khi chương trình chạy, nên chỗ thiếu không phải là không ai thấy. **Thời gian kéo dài:** từ khoảng **07/2015** đến **11/2019**, tức hơn 4 năm. Tính từ cảnh báo đầu tiên đến khi dừng là khoảng **5 năm**.
 
-| Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn (tệp, dòng, mã D) |
+| Ngày | Sự kiện | Ai thấy hoặc làm (chức danh) | Nguồn |
 |---|---|---|---|
-| 11/2014 | Cảnh báo pháp lý nội bộ: chia bình quân thu nhập năm từ cơ quan thuế (ATO) không phù hợp *Social Security Act 1991* | Cố vấn pháp lý nội bộ, Bộ Dịch vụ Xã hội (DSS) | Royal Commission into the Robodebt Scheme, *Report* (07/07/2023) |
-| 2015 | **Lỗi bắt đầu:** Triển khai hệ thống tự động tính nợ trợ cấp bằng trung bình thu nhập (`income averaging`), trái với luật tính theo thu nhập thực từng kỳ | Lãnh đạo chương trình, Bộ Dịch vụ Nhân sinh (DHS) | `docs/ho-so-ca/robodebt.md`, dòng 1, 3 (D1, D2, D3) |
-| 2017 | Tòa Phúc thẩm Hành chính (AAT) bắt đầu hủy các khoản nợ tính bằng trung bình thu nhập, nhưng hệ thống tự động không bị dừng | Thẩm phán hành chính (AAT) & Cấp quản lý khiếu nại (DHS) | Royal Commission into the Robodebt Scheme, *Report* (07/07/2023) |
-| 09–11/2019 | **Được phát hiện chính thức & dừng hệ thống:** Tổng cố vấn pháp lý Liên bang kết luận công thức trái luật (09/2019); trước vụ kiện tại Tòa án Liên bang (*Amato*), chính phủ chấm dứt cơ chế `income averaging` (11/2019) | Tổng cố vấn pháp lý Liên bang; Thứ trưởng Thường trực Bộ Dịch vụ Nhân sinh | `docs/ho-so-ca/robodebt.md`, dòng 1, 3 (D1, D4); Royal Commission *Report* (07/07/2023) |
-| 2020–2021 | **Được xử lý hậu quả:** Hoàn trả 746 triệu AUD cho khoảng 381.000 người; tổng nợ bị xóa hoặc giảm đạt 1,751 tỷ AUD (đã gồm khoản hoàn) | Lãnh đạo Cơ quan Dịch vụ Úc / Chính phủ Liên bang | `docs/ho-so-ca/robodebt.md`, dòng 5 (D5) |
-| 07/07/2023 | Ủy ban Hoàng gia công bố báo cáo cuối cùng, kết luận cơ chế là *"crude and cruel"*, không công bằng và không hợp pháp; ban hành 57 khuyến nghị | Ủy viên trưởng Ủy ban Hoàng gia Robodebt | `docs/ho-so-ca/robodebt.md`, dòng 7, 9 (D6, D7) |
+| 11/2014 | Có tư vấn pháp lý rằng cách chia bình quân thu nhập được đề xuất không phù hợp luật an sinh xã hội | Cố vấn pháp lý, Bộ Dịch vụ Xã hội (DSS) | RC |
+| Khoảng 07/2015 | **Lỗi bắt đầu:** chương trình tự động tính nợ bằng thu nhập trung bình, trong khi luật tính theo thu nhập thực từng kỳ | Chương trình do Bộ Dịch vụ Nhân sinh (DHS) phát triển; các nguồn đã đọc không nêu chức danh người phát hành | HS dòng 1, 3; TQ; HRLC (mốc khoảng 01/07/2015) |
+| Cuối 2016 | Chương trình bị công chúng chỉ trích mạnh nhưng vẫn tiếp tục | Công chúng | TQ |
+| 2017 | Một số quyết định của Tòa Phúc thẩm Hành chính (AAT) kết luận cách tính không đúng luật. Không phải mọi quyết định AAT đều theo hướng này, và chương trình không dừng | Thành viên AAT | RC; CT; TQ (AAT không ngăn được chương trình tiếp tục) |
+| 09/2019 | **Được xác nhận ở cấp cao:** ý kiến pháp lý kết luận cách tính trái luật | Tổng cố vấn pháp lý Liên bang (Solicitor-General) | RC |
+| 11/2019 | **Dừng:** công bố không còn lập nợ chỉ dựa trên thu nhập bình quân | Chính phủ Liên bang; các nguồn đã đọc không nêu chức danh người ký | TQ |
+| 2020 | **Xử lý:** dàn xếp vụ kiện tập thể và quyết định đưa về 0 các khoản nợ lập toàn bộ hoặc một phần bằng thu nhập bình quân | Chính phủ Liên bang | TQ |
+| 11/06/2021 | Tòa án Liên bang phê duyệt dàn xếp, trong đó có khoản 112 triệu AUD | Thẩm phán Tòa án Liên bang | HRLC |
+| 07/07/2023 | Ủy ban Hoàng gia công bố báo cáo, gọi cơ chế này là "crude and cruel", không công bằng và không hợp pháp, kèm 57 khuyến nghị | Ủy viên Ủy ban Hoàng gia | HS dòng 7; D6, D7 |
+| 04/09/2025 đến 23/06/2026 | Công bố thêm khoản dàn xếp 475 triệu AUD sau kháng cáo, sau đó được tòa phê duyệt | Chính phủ Liên bang; Tòa án Liên bang | SA |
 
 ## Phần A · Phiếu mổ xẻ
 
-| # | Câu hỏi | Trả lời | Bằng chứng (tệp, ngày, dòng, mã D) |
+| # | Câu hỏi | Trả lời | Bằng chứng (ký hiệu nguồn, ngày, dòng, mã D) |
 |---|---|---|---|
-| 1 | Tóm tắt sự cố trong một câu | Từ 2015 đến 2019, hệ thống tự động Robodebt của Chính phủ Úc tính nợ trợ cấp bằng công thức trung bình thu nhập trái luật, buộc nhà nước hoàn trả 746 triệu AUD cho khoảng 381.000 người và xóa/giảm tổng cộng 1,751 tỷ AUD nợ. | `docs/ho-so-ca/robodebt.md`, 2015–2019 & 07/07/2023, dòng 1, 3, 5 (D1, D2, D5) |
-| 2 | Lỗi gì tồn tại? | Hệ thống tự động tính nợ trợ cấp bằng cách lấy trung bình thu nhập cả năm (`income averaging`) chia đều cho từng kỳ, trong khi luật quy định tính theo thu nhập thực của từng kỳ. Lỗi nằm ở quy tắc nghiệp vụ và dữ liệu đầu vào trái luật được tự động hóa, không phải lỗi lập trình. | `docs/ho-so-ca/robodebt.md`, dòng 3, 11 (D2, D3, D7) |
-| 3 | Ai đã thấy, khi nào? | Theo hồ sơ trong repo, cách tính trái luật đã chạy nhiều năm (2015–2019) trước khi bị dừng và Ủy ban Hoàng gia (07/07/2023) kết luận không hợp pháp. Đối chiếu báo cáo gốc ngày 07/07/2023: cố vấn pháp lý nội bộ Bộ Dịch vụ Xã hội đã cảnh báo từ tháng 11/2014; Tòa Phúc thẩm Hành chính (AAT) nhiều lần hủy nợ từ năm 2017; Tổng cố vấn pháp lý Liên bang kết luận trái luật vào tháng 9/2019. | `docs/ho-so-ca/robodebt.md`, 2015–2019 & 07/07/2023, dòng 1, 3, 7, 9 (D1, D4, D6); Royal Commission *Report* (07/07/2023) |
-| 4 | Quyết định nào đã không được ra? | **Chuỗi đứt ở bước 3 — hai quyết định quản trị không được ra:** (1) **Quyết định từ chối phê duyệt (chặn triển khai)** công thức tính nợ bằng trung bình thu nhập khi chưa có xác nhận hợp pháp khớp với luật tính theo thu nhập thực từng kỳ; và (2) **Quyết định chính thức đình chỉ (dừng phát hành thông báo nợ tự động)** ngay khi có cảnh báo pháp lý và các quyết định hủy nợ, thay vì để chạy suốt 4 năm (2015–2019). | `docs/ho-so-ca/robodebt.md`, 2015–2019 & 07/07/2023, dòng 3, 7 (D2, D3, D4, D6) |
-| 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | **Vai trò: Owner.** **Chức danh:** Thứ trưởng Thường trực Bộ Dịch vụ Nhân sinh (Secretary of the Department of Human Services), với sự thẩm định pháp lý bắt buộc từ Giám đốc Pháp chế và phối hợp chính sách từ Thứ trưởng Bộ Dịch vụ Xã hội. **Lý do:** Đây là người đứng đầu nghiệp vụ sở hữu quy trình và dữ liệu tính/thu hồi nợ trợ cấp, chịu trách nhiệm giải trình cao nhất về tính hợp pháp của đầu ra và có thẩm quyền phê duyệt triển khai hoặc ký lệnh dừng hệ thống, không phải đội CNTT vận hành (Custodian). | `docs/ho-so-ca/robodebt.md`, dòng 3, 7, 11 (D2, D3, D6, D7) |
-| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | **Kiểu 2 · Chính sách không ai thực thi** (quy định pháp luật về tính trợ cấp theo thu nhập thực từng kỳ đã có rõ ràng trên văn bản, nhưng không có cơ chế buộc quy tắc hệ thống tự động tuân thủ; kèm yếu tố phụ của Kiểu 4 · Không đo được ở khâu theo dõi hậu kiểm). **Dấu hiệu đo được từ trước:** (1) Trạng thái thẩm định pháp lý của công thức `income averaging` chưa đạt (thiếu xác nhận khớp luật, có cảnh báo nội bộ từ 11/2014); (2) Tỷ lệ hồ sơ nợ bị khiếu nại và hủy/điều chỉnh tại AAT tăng liên tục từ 2017 cùng quy mô ảnh hưởng lên tới ~381.000 người. | `docs/ho-so-ca/robodebt.md`, dòng 3, 5, 7 (D2, D3, D5, D6); 5 kiểu ở `docs/lab/lab-ngay-1.html`, dòng 423–430 |
-| 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | • **Thiệt hại trực tiếp:** Hoàn trả **746 triệu AUD** cho khoảng **381.000 người**; tổng nợ bị xóa hoặc giảm là **1,751 tỷ AUD** *(đã gồm khoản hoàn 746 triệu AUD, không cộng dồn)*. Theo báo cáo gốc 2023, có thêm **112 triệu AUD** bồi thường thỏa thuận kiện tập thể ban đầu.<br>• **Chi phí làm lại:** Chi phí rà soát và hoàn tiền cho ~381.000 hồ sơ, chi phí pháp lý/kiện tụng, vận hành Ủy ban Hoàng gia (57 khuyến nghị) và cải tổ hệ thống — **ước đoán: 100–300 triệu AUD** *(giả định: 200–500 AUD/hồ sơ hành chính × 381.000 hồ sơ ≈ 76–190 triệu AUD + 30–100 triệu AUD chi phí pháp lý và vận hành Ủy ban Hoàng gia)*.<br>• **Cơ hội bị lỡ:** **Chưa định lượng thành tiền do hồ sơ không công bố số liệu** *(ghi nhận tổn thất phi tài chính có bằng chứng: suy giảm nghiêm trọng niềm tin công chúng, tổn thương tâm lý/tài chính với ~381.000 người dân, và lãng phí 4 năm nguồn lực hành chính lẽ ra dùng thu hồi nợ hợp pháp)*. | `docs/ho-so-ca/robodebt.md`, 07/07/2023, dòng 5, 7 (D5, D6, D7); Royal Commission *Report* (07/07/2023) |
+| 1 | Tóm tắt sự cố trong một câu | Từ 2015 đến 2019, chương trình tự động của Chính phủ Úc lập nợ trợ cấp dựa trên thu nhập bình quân thay vì thu nhập thực từng kỳ, dẫn tới việc phải hoàn tiền, xóa nợ và bồi thường trên quy mô lớn. | D1 (2015–2019); HS dòng 3; TQ (07/07/2023) |
+| 2 | Lỗi gì tồn tại? | Quy tắc nghiệp vụ lấy thu nhập cả năm chia đều cho từng kỳ, trong khi luật tính theo thu nhập thực của kỳ đó. Số chia đều không cho biết người dân thực sự kiếm được bao nhiêu trong từng kỳ. Tự động hóa đã áp quy tắc sai này trên quy mô lớn; hồ sơ không mô tả đây là lỗi lập trình. | HS dòng 3; D2, D3 |
+| 3 | Ai đã thấy, khi nào? | Cố vấn pháp lý DSS (11/2014, trước khi chạy); công chúng chỉ trích mạnh (cuối 2016); một số thành viên AAT (2017); Tổng cố vấn pháp lý Liên bang (09/2019). Trong chuỗi *lỗi tồn tại → có người thấy → quyết định chính thức*, hai bước đầu đã có. | RC (11/2014, 2017, 09/2019); TQ (cuối 2016) |
+| 4 | Quyết định nào đã không được ra? | **Chuỗi đứt ở bước 3.** Quyết định bị thiếu: **"Không cho phép dùng thu nhập bình quân làm căn cứ lập nợ cho đến khi có xác nhận bằng văn bản rằng cách tính phù hợp luật."** Quyết định này phải được ra trước khi phát hành và được xét lại mỗi khi có cảnh báo mới. Do không có nó, các cảnh báo về sau cũng không dẫn tới lệnh tạm dừng cho đến 11/2019. | TQ, lời tựa trích từ báo cáo (ít quan tâm đến việc bảo đảm chương trình hợp pháp, triển khai vội); D4 (chạy nhiều năm trước khi dừng) |
+| 5 | Vai trò nào lẽ ra phải ra quyết định đó (owner, steward, custodian, consumer)? Ghi một chức danh và lý do | **Owner: Thứ trưởng Thường trực Bộ Dịch vụ Nhân sinh (Secretary of the Department of Human Services).** Lý do: đây là người đứng đầu cơ quan phát triển chương trình, chịu trách nhiệm giải trình và có thẩm quyền cho phép hoặc chặn việc phát hành. Tư vấn pháp lý là đầu vào cho quyết định, còn đội kỹ thuật (custodian) không có thẩm quyền quyết định một cách tính có được dùng hay không. Việc gán chức danh này là lập luận của nhóm. | TQ (chương trình do DHS phát triển) |
+| 6 | Gần với kiểu hỏng nào trong 5 kiểu? Dấu hiệu nào lẽ ra đo được từ trước? | **Kiểu 2 · Chính sách không ai thực thi:** quy tắc đã có trong luật nhưng không có cơ chế buộc hệ thống làm theo. **Dấu hiệu đo được trước khi gửi nợ:** (1) số phiên bản quy tắc được phát hành mà không kèm xác nhận pháp lý bằng văn bản (báo động khi lớn hơn 0); (2) tỷ lệ khoản nợ có ít nhất một kỳ chỉ dựa trên thu nhập bình quân, không có bằng chứng thu nhập thực của kỳ đó (báo động khi lớn hơn 0%). Cả hai tính được từ hồ sơ phát hành và dữ liệu hệ thống, không phải chờ khiếu nại. | Danh sách 5 kiểu trong `docs/lab/lab-ngay-1.html`; D2, D3 |
+| 7 | Thiệt hại theo 3 loại: trực tiếp, làm lại, cơ hội bị lỡ (ước đoán ghi khoảng và giả định) | **Trực tiếp (khoảng 1,33 tỷ AUD tiền hoàn và dàn xếp):** hoàn 746 triệu cho khoảng 381.000 người; dàn xếp 112 triệu (đã gồm phí pháp lý); thêm 475 triệu sau kháng cáo. Con số 1,751 tỷ nợ bị xóa hoặc giảm đã gồm 746 triệu nên không cộng thêm. Phần còn lại, khoảng 1,005 tỷ, nhóm không tính là tiền chi ra. HRLC ghi số khác (khoảng 751 triệu và 1,763 tỷ); nhóm dùng số trong hồ sơ ca.<br><br>**Làm lại (ước đoán 115–325 triệu AUD):** xử lý hồ sơ 76–191 triệu *(giả định 200–500 AUD/người × 381.000, mỗi người một hồ sơ)*; Ủy ban Hoàng gia khoảng 30 triệu (ngân sách dự kiến); phí pháp lý và quản lý của dàn xếp sau 0–73,5 triệu (trần 13,5 + 60, ngoài 475 triệu); sửa hệ thống và công việc pháp lý khác 10–30 triệu *(giả định)*. Tổng được làm tròn.<br><br>**Cơ hội bị lỡ (ước đoán 40–360 triệu AUD):** công sức lẽ ra dùng cho thu hồi nợ hợp pháp và phục vụ người nhận trợ cấp *(giả định của nhóm, không có số liệu nguồn: 200–600 người toàn thời gian bị kéo sang trong 2–4 năm, chi phí 100.000–150.000 AUD/người/năm)*. Tổn hại về niềm tin và đời sống người dân không được quy ra tiền. | D5 và HS dòng 5 (746 triệu, 381.000, 1,751 tỷ); HRLC (112 triệu); SA (475 triệu, 13,5 triệu, 60 triệu); TQ (ngân sách Ủy ban) |
 
 ## Phần B · Thẻ kiểm soát
 
@@ -54,11 +66,11 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **T
 |---|---|
 | Tên kiểm soát | Kiểm thử quy tắc tính nợ trước khi phát hành |
 | Đặt ở đâu | Cổng phát hành phiên bản mới của quy tắc tính nợ trợ cấp. |
-| Ngưỡng hoặc điều kiện | 100% ca kiểm thử bắt buộc phải khớp kết quả chuẩn theo từng kỳ. Bộ ca có hai hồ sơ giả lập cùng tổng thu nhập năm nhưng khác phân bố theo kỳ, với kết quả nợ dự kiến khác nhau, và một hồ sơ chỉ có tổng thu nhập năm phải được chuyển sang rà soát. |
+| Ngưỡng hoặc điều kiện | Phiên bản bộ ca phải kèm mã xác nhận pháp lý bằng văn bản rằng kết quả chuẩn phù hợp luật; thiếu mã này là không đạt. 100% ca kiểm thử bắt buộc phải khớp kết quả chuẩn theo từng kỳ. Bộ ca có hai hồ sơ giả lập cùng tổng thu nhập năm nhưng khác phân bố theo kỳ, với kết quả nợ dự kiến khác nhau, và một hồ sơ chỉ có tổng thu nhập năm phải được chuyển sang rà soát. |
 | Người ký (một chức danh) | Giám đốc Chính sách Trợ cấp, phê duyệt bộ ca kiểm thử và kết quả chuẩn theo phiên bản. |
-| Tự động thế nào | Chạy bộ ca mỗi lần phát hành quy tắc. Tự chặn phát hành nếu có ca sai, ca không chạy hoặc thiếu phê duyệt cho bộ ca đang dùng. |
-| Bằng chứng để lại | Báo cáo kiểm thử ghi phiên bản quy tắc, phiên bản bộ ca, kết quả kỳ vọng và thực tế, thời điểm chạy, trạng thái chặn và mã bản ghi phê duyệt. |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | Giả định 400 AUD/lần × 12 lần = 4.800 AUD/năm. Với xác suất 10% mỗi năm có lỗi quy tắc thuộc phạm vi kiểm thử và 100.000 AUD thiệt hại có thể tránh nếu chặn được, lợi ích kỳ vọng là 10.000 AUD/năm. Đáng làm theo các giả định này. |
+| Tự động thế nào | Chạy bộ ca mỗi lần phát hành quy tắc. Tự chặn phát hành nếu có ca sai, ca không chạy, hoặc bộ ca đang dùng thiếu phê duyệt hay thiếu xác nhận pháp lý. |
+| Bằng chứng để lại | Báo cáo kiểm thử ghi phiên bản quy tắc, phiên bản bộ ca, kết quả kỳ vọng và thực tế, thời điểm chạy, trạng thái chặn, mã bản ghi phê duyệt và mã xác nhận pháp lý. |
+| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | Giả định 400 AUD/lần (khoảng 4 giờ công × 100 AUD) × 12 lần = 4.800 AUD/năm. Với xác suất 10% mỗi năm có lỗi quy tắc thuộc phạm vi kiểm thử và 100.000 AUD thiệt hại tránh được nếu chặn, lợi ích kỳ vọng là 10.000 AUD/năm. Đáng làm theo các giả định này. Mức 100.000 AUD được cố ý đặt rất thấp so với thiệt hại ở câu 7. Chưa tính công lập bộ ca và lấy tư vấn pháp lý ban đầu. |
 
 ### Thẻ 2
 
@@ -70,7 +82,7 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **T
 | Người ký (một chức danh) | Giám đốc Vận hành Trợ cấp, phê duyệt danh sách nguồn và điều kiện gửi. |
 | Tự động thế nào | Đối chiếu nguồn và kỳ thu nhập cho từng hồ sơ. Nếu không đạt hoặc phép kiểm tra gặp lỗi, giữ thông báo và mở phiếu rà soát. Chỉ đưa lại vào hàng đợi sau khi hồ sơ đạt lần kiểm tra tiếp theo. |
 | Bằng chứng để lại | Nhật ký ghi mã hồ sơ nội bộ, kỳ không đạt, lý do giữ, thời điểm kiểm tra, phiên bản quy tắc và mã phiếu rà soát. |
-| Đáng làm không | Giả định 500 AUD/lô × 52 lô = 26.000 AUD/năm, đã tính công rà soát phát sinh. Với xác suất 20% mỗi năm có lô thiếu bằng chứng và 200.000 AUD thiệt hại có thể tránh nếu giữ được các thông báo đó, lợi ích kỳ vọng là 40.000 AUD/năm. Đáng làm theo các giả định này. |
+| Đáng làm không | Giả định 500 AUD/lô (khoảng 5 giờ công × 100 AUD) × 52 lô = 26.000 AUD/năm, đã gồm công rà soát phát sinh ở mức giả định; khối lượng thực tế có thể cao hơn nhiều. Với xác suất 20% mỗi năm có lô thiếu bằng chứng và 200.000 AUD thiệt hại tránh được nếu giữ các thông báo đó, lợi ích kỳ vọng là 40.000 AUD/năm. Đáng làm theo các giả định này; điểm hòa vốn là xác suất 13% mỗi năm. |
 
 ### Thẻ 3
 
@@ -78,18 +90,23 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **T
 |---|---|
 | Tên kiểm soát | Tự động tạm dừng thông báo nợ khi có tín hiệu cách tính trái luật |
 | Đặt ở đâu | Khâu theo dõi sau phát hành; cờ tạm dừng nằm ở hàng đợi gửi thông báo nợ, áp theo phiên bản quy tắc. |
-| Ngưỡng hoặc điều kiện | Tạm dừng khi gặp một trong ba điều kiện: (1) có 1 quyết định của AAT, tòa án hoặc 1 ý kiến pháp lý chính thức kết luận hay cảnh báo cách tính không phù hợp luật; (2) trong 30 ngày gần nhất, trên 5% hồ sơ đã giải quyết khiếu nại bị hủy hoặc điều chỉnh nợ do cách tính (xét khi có từ 20 hồ sơ); (3) dữ liệu theo dõi không cập nhật quá 24 giờ. Các mức 5%, 20 hồ sơ và 24 giờ là giả định của nhóm. |
+| Ngưỡng hoặc điều kiện | Tạm dừng khi gặp một trong ba điều kiện: (1) có 1 quyết định của AAT hoặc tòa án, hoặc 1 ý kiến pháp lý chính thức, kết luận hay cảnh báo cách tính không phù hợp luật; (2) trong 30 ngày gần nhất, trên 5% hồ sơ đã giải quyết khiếu nại bị hủy hoặc điều chỉnh nợ do cách tính (xét khi có từ 20 hồ sơ); (3) dữ liệu theo dõi không cập nhật quá 24 giờ. Các mức 5%, 20 hồ sơ và 24 giờ là giả định của nhóm. |
 | Người ký (một chức danh) | Thứ trưởng Thường trực Bộ Dịch vụ Nhân sinh, phê duyệt ngưỡng và lệnh mở lại. |
-| Tự động thế nào | Quyết định khiếu nại và ý kiến pháp lý phải được nhập vào hệ thống, có trường bắt buộc "liên quan đến cách tính". Hệ thống kiểm tra ngay khi có bản ghi mới và ít nhất mỗi ngày một lần. Chạm điều kiện thì tự khóa việc gửi thông báo của phiên bản quy tắc liên quan và mở phiếu sự cố. Hệ thống cũng khóa gửi nếu phép kiểm tra bị lỗi. Chỉ mở khóa khi có lệnh đã ký, nguyên nhân đã được xử lý và bộ kiểm thử ở Thẻ 1 đạt 100%. |
+| Tự động thế nào | Hệ thống quản lý khiếu nại và sổ đăng ký ý kiến pháp lý tự đẩy bản ghi mới sang bộ kiểm tra, có trường bắt buộc "liên quan đến cách tính". Bản ghi để trống trường này quá 1 ngày làm việc được tính là có liên quan và chuyển người rà soát; nếu bản ghi đó kết luận hoặc cảnh báo không phù hợp luật thì khóa gửi. Hệ thống kiểm tra ngay khi có bản ghi mới và ít nhất mỗi ngày một lần. Chạm điều kiện thì tự khóa việc gửi thông báo của phiên bản quy tắc liên quan và mở phiếu sự cố. Hệ thống cũng khóa gửi nếu phép kiểm tra bị lỗi. Chỉ mở khóa khi có lệnh đã ký, nguyên nhân đã được xử lý và bộ kiểm thử ở Thẻ 1 đạt 100%. |
 | Bằng chứng để lại | Nhật ký ghi điều kiện bị chạm, mã quyết định hoặc ý kiến pháp lý, tỷ lệ cùng tử số và mẫu số, phiên bản quy tắc, thời điểm khóa và mở, số thông báo bị giữ, mã phiếu sự cố và bản ghi lệnh mở lại. |
-| Đáng làm không | Giả định 100 AUD/lần × 365 lần = 36.500 AUD/năm (gồm vận hành và công phân loại quyết định), cộng 20.000 AUD/năm chi phí dự phòng cho tạm dừng nhầm, tổng 56.500 AUD/năm. Với xác suất 10% mỗi năm có cách tính trái luật lọt qua Thẻ 1 và Thẻ 2, và 1.000.000 AUD thiệt hại có thể tránh nhờ dừng sớm, lợi ích kỳ vọng là 100.000 AUD/năm. Đáng làm theo các giả định này; điểm hòa vốn là xác suất 5,65% mỗi năm. |
+| Đáng làm không | Giả định 100 AUD/lần (khoảng 1 giờ công) × 365 lần = 36.500 AUD/năm (gồm vận hành và công phân loại quyết định), cộng 20.000 AUD/năm dự phòng cho tạm dừng nhầm, tổng 56.500 AUD/năm. Với xác suất 10% mỗi năm có cách tính trái luật lọt qua Thẻ 1 và Thẻ 2, và 1.000.000 AUD thiệt hại tránh được nhờ dừng sớm, lợi ích kỳ vọng là 100.000 AUD/năm. Đáng làm theo các giả định này; điểm hòa vốn là xác suất 5,65% mỗi năm. |
 
 ## Đề xuất của nhóm
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-…
+**Thẻ 1.** Thẻ này có chi phí giả định thấp nhất (4.800 AUD/năm, so với 26.000 của Thẻ 2 và 56.500 của Thẻ 3) và chặn sớm nhất, trước khi có thông báo nợ nào được gửi. Hai hồ sơ cùng tổng thu nhập năm nhưng phân bố khác nhau sẽ ra cùng một kết quả nếu hệ thống chia bình quân, trong khi kết quả chuẩn khác nhau, nên cách tính này không qua được kiểm thử. Điều kiện để thẻ có tác dụng là kết quả chuẩn phải đúng luật: nếu người ký duyệt kết quả chuẩn theo cách chia bình quân thì kiểm thử vẫn đạt. Vì vậy thẻ yêu cầu xác nhận pháp lý bằng văn bản và khóa phát hành khi thiếu xác nhận. Thẻ 1 không thay được Thẻ 2 (thiếu bằng chứng ở từng hồ sơ) và Thẻ 3 (kết luận pháp lý xuất hiện sau khi phát hành).
+
+Bảng dưới là kế hoạch cho tình huống giả định áp dụng các thẻ vào một hệ thống tương tự hôm nay; hạn do nhóm đề xuất.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| Lấy xác nhận pháp lý, lập và phê duyệt bộ ca kiểm thử, bật cổng chặn phát hành (Thẻ 1) | Giám đốc Chính sách Trợ cấp | 31/01/2027 | Cao |
+| Phê duyệt nguồn thu nhập và bật kiểm tra bằng chứng trước khi gửi thông báo (Thẻ 2) | Giám đốc Vận hành Trợ cấp | 28/02/2027 | Cao |
+| Phê duyệt ngưỡng tạm dừng và quy trình mở lại (Thẻ 3) | Thứ trưởng Thường trực Bộ Dịch vụ Nhân sinh | 31/03/2027 | Vừa |
+| Rà lại các ngưỡng và giả định chi phí bằng dữ liệu vận hành của quý đầu | Giám đốc Vận hành Trợ cấp | 30/06/2027 | Vừa |

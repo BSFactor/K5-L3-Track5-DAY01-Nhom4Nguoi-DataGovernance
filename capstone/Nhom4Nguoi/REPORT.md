@@ -52,13 +52,13 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **T
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | … |
+| Tên kiểm soát | Kiểm thử quy tắc tính nợ trước khi phát hành |
+| Đặt ở đâu | Cổng phát hành phiên bản mới của quy tắc tính nợ trợ cấp. |
+| Ngưỡng hoặc điều kiện | 100% ca kiểm thử bắt buộc phải khớp kết quả chuẩn theo từng kỳ. Bộ ca có hai hồ sơ giả lập cùng tổng thu nhập năm nhưng khác phân bố theo kỳ, với kết quả nợ dự kiến khác nhau, và một hồ sơ chỉ có tổng thu nhập năm phải được chuyển sang rà soát. |
+| Người ký (một chức danh) | Giám đốc Chính sách Trợ cấp, phê duyệt bộ ca kiểm thử và kết quả chuẩn theo phiên bản. |
+| Tự động thế nào | Chạy bộ ca mỗi lần phát hành quy tắc. Tự chặn phát hành nếu có ca sai, ca không chạy hoặc thiếu phê duyệt cho bộ ca đang dùng. |
+| Bằng chứng để lại | Báo cáo kiểm thử ghi phiên bản quy tắc, phiên bản bộ ca, kết quả kỳ vọng và thực tế, thời điểm chạy, trạng thái chặn và mã bản ghi phê duyệt. |
+| Đáng làm không (chi phí × số lần chạy so với xác suất × thiệt hại; giả định) | Giả định 400 AUD/lần × 12 lần = 4.800 AUD/năm. Với xác suất 10% mỗi năm có lỗi quy tắc thuộc phạm vi kiểm thử và 100.000 AUD thiệt hại có thể tránh nếu chặn được, lợi ích kỳ vọng là 10.000 AUD/năm. Đáng làm theo các giả định này. |
 
 ### Thẻ 2
 

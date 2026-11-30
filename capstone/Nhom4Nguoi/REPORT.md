@@ -64,13 +64,13 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **T
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | Kiểm tra bằng chứng thu nhập trước khi gửi thông báo nợ |
+| Đặt ở đâu | Sau khi tính khoản nợ dự kiến, trước khi chuyển thông báo sang hàng đợi gửi. |
+| Ngưỡng hoặc điều kiện | 100% kỳ dùng để xác lập khoản nợ phải có bản ghi thu nhập thực tế từ nguồn được phê duyệt và khớp với kỳ đang xét. Chỉ cần thiếu bằng chứng ở một kỳ thì hồ sơ không đủ điều kiện gửi tự động. |
+| Người ký (một chức danh) | Giám đốc Vận hành Trợ cấp, phê duyệt danh sách nguồn và điều kiện gửi. |
+| Tự động thế nào | Đối chiếu nguồn và kỳ thu nhập cho từng hồ sơ. Nếu không đạt hoặc phép kiểm tra gặp lỗi, giữ thông báo và mở phiếu rà soát. Chỉ đưa lại vào hàng đợi sau khi hồ sơ đạt lần kiểm tra tiếp theo. |
+| Bằng chứng để lại | Nhật ký ghi mã hồ sơ nội bộ, kỳ không đạt, lý do giữ, thời điểm kiểm tra, phiên bản quy tắc và mã phiếu rà soát. |
+| Đáng làm không | Giả định 500 AUD/lô × 52 lô = 26.000 AUD/năm, đã tính công rà soát phát sinh. Với xác suất 20% mỗi năm có lô thiếu bằng chứng và 200.000 AUD thiệt hại có thể tránh nếu giữ được các thông báo đó, lợi ích kỳ vọng là 40.000 AUD/năm. Đáng làm theo các giả định này. |
 
 ### Thẻ 3
 

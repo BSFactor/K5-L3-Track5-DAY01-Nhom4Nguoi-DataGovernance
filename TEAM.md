@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 01
 
-- **Tên nhóm**
-- **Lớp**
-- **Ca được giao**
+- **Tên nhóm** Nhom4Nguoi
+- **Lớp** L3-Track5
+- **Ca được giao** 3
 
 ## Thành viên và phân công
 
@@ -10,8 +10,10 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Nguyễn Nam Khánh  | 2A202603871| | |
+| 2 | Hồ Đức Mạnh| 2A202603609| | |
+| 3 | Nguyễn Tuấn Kiệt| 2A202603417| | |
+| 4 | Bùi Ngọc Vũ| 2A202603463| | |
 
 ## INDIVIDUAL
 

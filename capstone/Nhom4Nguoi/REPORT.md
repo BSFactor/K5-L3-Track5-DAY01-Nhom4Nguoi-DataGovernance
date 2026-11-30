@@ -1,6 +1,6 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
-Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "…" bằng nội dung của nhóm. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
+Báo cáo mổ xẻ sự cố của nhóm Nhom4Nguoi. Mỗi kết luận trỏ tới một chi tiết có ngày hoặc nguồn trong hồ sơ. Chấm theo [`Rubric.md`](../../Rubric.md).
 
 - **Nhóm:** Nhom4Nguoi
 - **Thành viên:**
@@ -17,9 +17,9 @@ Chép tệp này thành `capstone/<ten-nhom>/REPORT.md` rồi thay mọi dấu "
 
 Người đọc chỉ đọc phần này vẫn phải biết chuyện gì xảy ra và cần làm gì. Đưa kết luận lên đầu, chi tiết để ở dưới.
 
-- **Kết luận:** sự cố xảy ra vì quyết định nào chưa ai ra? …
-- **Con số đáng chú ý nhất:** thiệt hại hoặc độ trễ phát hiện, kèm khoảng ước đoán. …
-- **Đề nghị:** chức danh nào phê duyệt kiểm soát nào, trước ngày nào. …
+- **Kết luận:** Sự cố Robodebt xảy ra vì không có quyết định từ chối phê duyệt công thức `income averaging` trái luật trước khi triển khai (2015) và không có quyết định đình chỉ hệ thống dù đã có cảnh báo pháp lý từ 11/2014 và hủy nợ tại AAT từ 2017.
+- **Con số đáng chú ý nhất:** Hệ thống chạy 4 năm (2015–2019), buộc nhà nước hoàn trả 746 triệu AUD cho khoảng 381.000 người, xóa/giảm tổng cộng 1,751 tỷ AUD nợ, kèm ước đoán 100–300 triệu AUD chi phí làm lại.
+- **Đề nghị:** Giám đốc Chính sách Trợ cấp phê duyệt bộ ca kiểm thử quy tắc tính nợ (Thẻ 1) trước ngày 15/12/2026 để chặn công thức trái luật ngay tại cổng phát hành.
 
 ## Dòng thời gian
 
@@ -88,8 +88,11 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **T
 
 Kiểm soát nhóm đề cử là "rẻ nhất mà vẫn chặn được sự cố", và lý do (một đoạn ngắn):
 
-…
+Nhóm đề cử **Thẻ 1 — Kiểm thử quy tắc tính nợ trước khi phát hành** là kiểm soát rẻ nhất mà vẫn chặn được sự cố: chi phí ước tính chỉ 4.800 AUD/năm (400 AUD/lần × 12 lần), thấp hơn nhiều so với Thẻ 2 (26.000 AUD/năm) và Thẻ 3 (56.500 AUD/năm), nhưng chặn được nguyên nhân gốc rễ ngay tại cổng phát hành trước khi công thức `income averaging` đi vào vận hành và tạo ra hàng trăm nghìn thông báo nợ trái luật.
 
 | Việc cần làm | Chủ trì (một chức danh) | Hạn | Ưu tiên (cao, vừa, thấp) |
 |---|---|---|---|
-| … | … | … | … |
+| Xây dựng và phê duyệt bộ ca kiểm thử chuẩn khớp luật theo kỳ (Thẻ 1) | Giám đốc Chính sách Trợ cấp | 15/12/2026 | cao |
+| Tích hợp cổng kiểm thử tự động chặn phát hành khi có ca sai | Trưởng nhóm Kỹ thuật Hệ thống Trợ cấp | 22/12/2026 | cao |
+| Triển khai đối soát bằng chứng thu nhập thực tế trước khi gửi (Thẻ 2) | Giám đốc Vận hành Trợ cấp | 31/12/2026 | vừa |
+| Thiết lập cơ chế tự động tạm dừng khi có cảnh báo pháp lý/tỷ lệ hủy > 5% (Thẻ 3) | Thứ trưởng Thường trực Bộ Dịch vụ Nhân sinh | 15/01/2027 | vừa |

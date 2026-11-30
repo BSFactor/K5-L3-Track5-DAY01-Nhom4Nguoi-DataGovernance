@@ -76,13 +76,13 @@ Từ lúc lỗi bắt đầu đến lúc được phát hiện và xử lý. **T
 
 | Mục | Nội dung |
 |---|---|
-| Tên kiểm soát | … |
-| Đặt ở đâu | … |
-| Ngưỡng hoặc điều kiện | … |
-| Người ký (một chức danh) | … |
-| Tự động thế nào | … |
-| Bằng chứng để lại | … |
-| Đáng làm không | … |
+| Tên kiểm soát | Tự động tạm dừng thông báo nợ khi có tín hiệu cách tính trái luật |
+| Đặt ở đâu | Khâu theo dõi sau phát hành; cờ tạm dừng nằm ở hàng đợi gửi thông báo nợ, áp theo phiên bản quy tắc. |
+| Ngưỡng hoặc điều kiện | Tạm dừng khi gặp một trong ba điều kiện: (1) có 1 quyết định của AAT, tòa án hoặc 1 ý kiến pháp lý chính thức kết luận hay cảnh báo cách tính không phù hợp luật; (2) trong 30 ngày gần nhất, trên 5% hồ sơ đã giải quyết khiếu nại bị hủy hoặc điều chỉnh nợ do cách tính (xét khi có từ 20 hồ sơ); (3) dữ liệu theo dõi không cập nhật quá 24 giờ. Các mức 5%, 20 hồ sơ và 24 giờ là giả định của nhóm. |
+| Người ký (một chức danh) | Thứ trưởng Thường trực Bộ Dịch vụ Nhân sinh, phê duyệt ngưỡng và lệnh mở lại. |
+| Tự động thế nào | Quyết định khiếu nại và ý kiến pháp lý phải được nhập vào hệ thống, có trường bắt buộc "liên quan đến cách tính". Hệ thống kiểm tra ngay khi có bản ghi mới và ít nhất mỗi ngày một lần. Chạm điều kiện thì tự khóa việc gửi thông báo của phiên bản quy tắc liên quan và mở phiếu sự cố. Hệ thống cũng khóa gửi nếu phép kiểm tra bị lỗi. Chỉ mở khóa khi có lệnh đã ký, nguyên nhân đã được xử lý và bộ kiểm thử ở Thẻ 1 đạt 100%. |
+| Bằng chứng để lại | Nhật ký ghi điều kiện bị chạm, mã quyết định hoặc ý kiến pháp lý, tỷ lệ cùng tử số và mẫu số, phiên bản quy tắc, thời điểm khóa và mở, số thông báo bị giữ, mã phiếu sự cố và bản ghi lệnh mở lại. |
+| Đáng làm không | Giả định 100 AUD/lần × 365 lần = 36.500 AUD/năm (gồm vận hành và công phân loại quyết định), cộng 20.000 AUD/năm chi phí dự phòng cho tạm dừng nhầm, tổng 56.500 AUD/năm. Với xác suất 10% mỗi năm có cách tính trái luật lọt qua Thẻ 1 và Thẻ 2, và 1.000.000 AUD thiệt hại có thể tránh nhờ dừng sớm, lợi ích kỳ vọng là 100.000 AUD/năm. Đáng làm theo các giả định này; điểm hòa vốn là xác suất 5,65% mỗi năm. |
 
 ## Đề xuất của nhóm
 
